@@ -1,0 +1,25 @@
+{
+  "name": "qa-task-igaming-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript for qa-task-igaming ",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "PWDEBUG=1 playwright test",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen",
+    "test:smoke": "playwright test --grep \"@smoke\"",
+    "test:regression": "playwright test --grep \"@regression\"",
+    "test:smoke:headed": "playwright test --headed --grep \"@smoke\"",
+    "test:regression:headed": "playwright test --headed --grep \"@regression\"",
+    "test:tag": "playwright test --grep \"@\""
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.6.3"
+  }
+}
